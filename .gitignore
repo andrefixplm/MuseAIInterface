@@ -1,0 +1,25 @@
+# Build / dependencias
+target/
+node_modules/
+bin/
+obj/
+dist/
+build/
+
+# Ambientes virtuais e caches
+  .venv/
+venv/
+__pycache__/
+
+# Logs
+*.log
+
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Backup local da fase anterior
+backup_antes_fase1/

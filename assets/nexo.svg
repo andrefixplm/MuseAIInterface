@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="case" x2=".32" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".52" stop-color="#dff5ff"/><stop offset="1" stop-color="#79acd7"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".35" y2="1">
+      <stop stop-color="#255781"/><stop offset=".58" stop-color="#0a2547"/><stop offset="1" stop-color="#06152f"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop stop-color="#adffff"/><stop offset="1" stop-color="#00dcff"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#071c36" stroke-width="10" stroke-linejoin="round">
+    <path d="M145 72l32-48" stroke-width="14"/>
+    <circle cx="177" cy="25" r="18" fill="url(#ice)" stroke-width="8"/>
+    <rect x="6" y="106" width="244" height="72" rx="25" fill="#6398c9"/>
+    <rect x="26" y="53" width="204" height="181" rx="72" fill="#5985af"/>
+  </g>
+  <rect x="11" y="123" width="9" height="35" rx="5" fill="url(#ice)"/>
+  <rect x="236" y="123" width="9" height="35" rx="5" fill="url(#ice)"/>
+  <rect x="31" y="58" width="194" height="160" rx="64" fill="url(#case)"/>
+  <path d="M72 74Q90 65 127 66" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <rect x="43" y="83" width="170" height="122" rx="54" fill="#f9ffff"/>
+  <rect x="43" y="80" width="170" height="120" rx="54" fill="url(#glass)" stroke="#527ca0" stroke-width="4"/>
+  <path d="M65 116Q82 91 121 92" fill="none" stroke="#699fc9" stroke-width="5" stroke-linecap="round"/>
+  <g fill="url(#ice)">
+    <rect x="78" y="115" width="23" height="41" rx="12"/>
+    <rect x="155" y="115" width="23" height="41" rx="12"/>
+  </g>
+  <g fill="#fff"><circle cx="87" cy="123" r="5"/><circle cx="164" cy="123" r="5"/><circle cx="173" cy="20" r="5"/></g>
+  <path d="M113 165Q128 180 143 165" stroke="#5af4ff" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M74 164h12m84 0h12" stroke="#638fb4" stroke-width="5" stroke-linecap="round"/>
+</svg>
